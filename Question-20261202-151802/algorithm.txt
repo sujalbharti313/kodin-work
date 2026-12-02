@@ -1,0 +1,4 @@
+Define a student class containing name roll_no and show() method to print these details
+Inside the main method, instantiate two students objects (a1 and a2)
+Assign a specific name ("Sujal Bharti","Beta") and roll numbers to both objects 
+Call the show() method on each objects to outputs their stored data 
