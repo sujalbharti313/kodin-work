@@ -1,0 +1,1 @@
+We have learnt how to create student with two attributes name and roll_no with one method
