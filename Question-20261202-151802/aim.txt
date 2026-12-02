@@ -1,0 +1,1 @@
+To create a student with two attributes name and roll no, with one method.Create a two object of the class to demonstrate execution of the bluprint
