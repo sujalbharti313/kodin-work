@@ -1,0 +1,6 @@
+constructor : A constructor is a special initialization method that run automatically when an object is created . it must share the exact name of its class and has no return type
+Define a student class with attributes name and roll_no
+Create a parameterized constructor student (String n,int r) to initialize these variavbles  when an object is created
+Define show ()method to print the student's data
+inside the main method instantiate two object (s1 and s2), passing the required data indirectly through the constructor arguments
+Calls the show() method on each object to display their respective details
