@@ -1,0 +1,1 @@
+To implement multithreading in java by creating two threads and exceuting them concurrently using start() and join()
