@@ -1,0 +1,1 @@
+To design a java program with constructor and initialize an object with constructor 
