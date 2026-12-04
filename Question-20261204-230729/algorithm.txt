@@ -1,0 +1,7 @@
+Create two classes , Task 1 and Task 2 exending threads
+Override the run() method in both classes
+Print numbers 1 to 5 with a 1 - second delay using Thread.sleep()
+Create objects of both threads in main()
+Start both Thread using start()
+Use join() to wait for both threads to complete
+Calculate and display the total execution time 
