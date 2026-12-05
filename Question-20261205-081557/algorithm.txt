@@ -1,0 +1,6 @@
+Initialize the shared variable count = 0
+Create a two thread t1 and t2 
+Each thread increment count 10000 times
+Start both thread simultaneously
+Use join() to wait for both threads to finish
+Display the final value of count
