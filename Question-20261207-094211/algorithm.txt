@@ -1,0 +1,6 @@
+Start
+Cretae an Employee superclasswith the calculateSalary() method
+Create FullTimeEmployeeand PartTimeEmployee subclasses
+Override the calculateSalary() method in both subclasses
+Create objects using an employee reference
+Call the method and displaythe salaries
